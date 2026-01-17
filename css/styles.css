@@ -1,0 +1,345 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.navbar {
+    background-color: #337ab7;
+    border-bottom: 3px solid #286090;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #fff !important;
+    font-size: 22px;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #fff !important;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.hero-section {
+    background-color: #337ab7;
+    color: #fff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn-primary-custom {
+    background-color: #5cb85c;
+    border: 1px solid #4cae4c;
+    color: #fff;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.btn-primary-custom:hover {
+    background-color: #449d44;
+    border-color: #398439;
+    color: #fff;
+}
+
+.btn-secondary-custom {
+    background-color: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.btn-secondary-custom:hover {
+    background-color: #fff;
+    color: #337ab7;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.features-section {
+    padding: 60px 0;
+    background-color: #fff;
+}
+
+.flip-card {
+    perspective: 1000px;
+    height: 250px;
+    margin-bottom: 20px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 25px 15px;
+    background-color: #fff;
+}
+
+.flip-card-front {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.flip-card-back {
+    background-color: #337ab7;
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.flip-card-back h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.flip-card-back p {
+    font-size: 13px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.flip-card-back .btn-card-link {
+    background-color: #fff;
+    color: #337ab7;
+    padding: 8px 20px;
+    font-size: 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+}
+
+.flip-card-back .btn-card-link:hover {
+    background-color: #f0f0f0;
+    color: #286090;
+}
+
+.feature-icon {
+    font-size: 40px;
+    color: #337ab7;
+    margin-bottom: 15px;
+}
+
+.flip-card-front h4 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.flip-card-front p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.stats-section {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.stat-box {
+    text-align: center;
+    padding: 20px;
+}
+
+.stat-number {
+    font-size: 36px;
+    font-weight: bold;
+    color: #337ab7;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #777;
+    text-transform: uppercase;
+}
+
+.resources-section {
+    padding: 60px 0;
+    background-color: #fff;
+}
+
+.resource-item {
+    display: block;
+    padding: 15px 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    color: #337ab7;
+    text-decoration: none;
+}
+
+.resource-item:hover {
+    background-color: #337ab7;
+    color: #fff;
+    border-color: #337ab7;
+}
+
+.resource-item i {
+    margin-right: 10px;
+}
+
+.cta-section {
+    padding: 60px 0;
+    background-color: #5cb85c;
+    color: #fff;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.btn-cta {
+    background-color: #fff;
+    color: #5cb85c;
+    padding: 12px 35px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-cta:hover {
+    background-color: #f5f5f5;
+    color: #449d44;
+}
+
+footer {
+    background-color: #333;
+    color: #ccc;
+    padding: 40px 0 20px;
+}
+
+.footer-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.footer-text {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-color: #555;
+    color: #fff;
+    text-align: center;
+    line-height: 35px;
+    border-radius: 4px;
+    margin-right: 5px;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background-color: #337ab7;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    margin-top: 30px;
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+}
